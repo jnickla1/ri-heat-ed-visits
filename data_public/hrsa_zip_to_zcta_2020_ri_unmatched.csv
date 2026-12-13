@@ -1,0 +1,10 @@
+ZIP_CODE,PO_NAME,STATE,ZIP_TYPE,ZCTA,zip_join_type
+02801,Adamsville,RI,Post Office or large volume customer,02837,Spatial join to ZCTA
+02862,Pawtucket,RI,Post Office or large volume customer,02860,Spatial join to ZCTA
+02877,Slocum,RI,Zip Code Area,02822,Spatial join to ZCTA
+02880,Wakefield,RI,Post Office or large volume customer,02879,Spatial join to ZCTA
+02883,Peace Dale,RI,Post Office or large volume customer,02879,Spatial join to ZCTA
+02887,Warwick,RI,Post Office or large volume customer,02886,Spatial join to ZCTA
+02901,Providence,RI,Post Office or large volume customer,02903,Spatial join to ZCTA
+02902,Providence,RI,Post Office or large volume customer,02903,Spatial join to ZCTA
+02940,Providence,RI,Post Office or large volume customer,02904,Spatial join to ZCTA

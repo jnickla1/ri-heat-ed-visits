@@ -1,0 +1,9 @@
+{
+  "title": "Analysis code for: Rhode Island Heat Impacts on ED Visits and Dispositions",
+  "upload_type": "software",
+  "description": "R and Python code for a distributed lag non-linear model analysis of warm-season heat and emergency department visits and dispositions in Rhode Island, and the related climate projections. Patient-level data are held under a data use agreement and are not included.",
+  "creators": [{"name": "Nicklas, John", "affiliation": "Brown University"}],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["heat", "emergency department", "distributed lag non-linear model", "climate projections", "Rhode Island"]
+}
